@@ -20,7 +20,8 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="SINSET 2027" />
     <meta property="og:url" content="https://sinset.poornima.edu.in/" />
-    <meta property="og:title" content="SINSET 2027 — International Conference on Sustainable Innovations | Poornima University, Jaipur" />
+    <meta property="og:title"
+        content="SINSET 2027 — International Conference on Sustainable Innovations | Poornima University, Jaipur" />
     <meta property="og:description"
         content="SINSET 2027: 1st International Conference on Sustainable Innovations in Natural Sciences, Engineering and Technology. February 27–28, 2027 · Poornima University, Jaipur. Hybrid Mode. Scopus-Indexed." />
     <meta property="og:image"
@@ -29,7 +30,8 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SINSET 2027 — International Conference on Sustainable Innovations | Poornima University, Jaipur" />
+    <meta name="twitter:title"
+        content="SINSET 2027 — International Conference on Sustainable Innovations | Poornima University, Jaipur" />
     <meta name="twitter:description"
         content="SINSET 2027: 1st International Conference on Sustainable Innovations in Natural Sciences, Engineering and Technology. February 27–28, 2027 · Poornima University, Jaipur." />
     <meta name="twitter:image"
@@ -2138,9 +2140,18 @@
             background: var(--bg-card);
             border: 1px solid var(--line);
             border-radius: var(--radius);
-            padding: 34px 28px;
+            padding: 36px 28px;
             box-shadow: var(--shadow);
             scroll-margin-top: 110px;
+        }
+
+        .pub-main-title {
+            font-family: "Sora", sans-serif;
+            font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+            font-weight: 800;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+            margin-bottom: 14px;
         }
 
         .pub-label {
@@ -2150,7 +2161,20 @@
             text-transform: uppercase;
             letter-spacing: 0.1em;
             display: block;
-            margin-bottom: 20px;
+            margin-bottom: 12px;
+        }
+
+        .pub-label strong {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        .pub-strip>p {
+            max-width: 820px;
+            margin: 0 auto 24px;
+            font-size: 0.94rem;
+            color: var(--ink-2);
+            line-height: 1.65;
         }
 
         .pub-logos {
@@ -2261,6 +2285,12 @@
             font-size: 0.9rem;
             color: var(--ink-2);
             line-height: 1.65;
+        }
+
+        .pub-scopus-bottom {
+            margin-top: 26px;
+            display: flex;
+            justify-content: center;
         }
 
         /* ---------- Registration ---------- */
@@ -4594,23 +4624,26 @@
                     Azure cloud services as well as for software development and support.</small>
             </div>
             <div class="pub-strip reveal" id="publication-partners">
-                <span class="pub-label">Accepted papers will be submitted for publication in</span>
+                <h3 class="pub-main-title">Publication <span class="grad-text">Opportunities</span></h3>
+                <span class="pub-label"><strong>Selected papers will be submitted for publication in World Scientific
+                        and COPAL Publishing</strong></span>
+                <p>Selected researchers associated with SINSET 2027 may be considered for regular manuscript
+                    invitations from the Wiley journal <em>physica status solidi (b)</em>, based on journal scope
+                    and suitability, with all submissions subject to the journal’s standard editorial assessment and
+                    peer-review procedures.</p>
+
                 <div class="pub-logos">
                     <img src="https://www.worldscientific.com/pb-assets/releasedAssets/images/WSPC-LOGO-250-1541381839657.png"
                         alt="World Scientific" class="pub-partner-img" />
                     <img src="https://static.wixstatic.com/media/d447a4_ee654a8e26564442bcb87a1d842e0033~mv2.jpg/v1/fill/w_848,h_334,al_c/d447a4_ee654a8e26564442bcb87a1d842e0033~mv2.jpg"
                         alt="Copal Publishing" class="pub-partner-img" />
-                    <div class="pub-logo scopus">Scopus-Indexed</div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXsjvKgCFUA-jWXl0_pV4vH5S4fij5PiE9aZLrlSfPNA&s=10"
+                        alt="Wiley" class="pub-partner-img" />
+                    <img src="https://onlinelibrary.wiley.com/pb-assets/journal-banners/15213951-1545123108027.jpg"
+                        alt="physica status solidi (b)" class="pub-partner-img pub-wiley-banner" />
                 </div>
-                <div class="pub-wiley">
-                    <h4>Publication Opportunity with Wiley</h4>
-                    <p>Selected researchers associated with SINSET 2027 may be considered for regular manuscript invitations from the Wiley journal <em>physica status solidi (b)</em>, based on journal scope and suitability, with all submissions subject to the journal’s standard editorial assessment and peer-review procedures.</p>
-                    <div class="pub-wiley-logos">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXsjvKgCFUA-jWXl0_pV4vH5S4fij5PiE9aZLrlSfPNA&s=10"
-                            alt="Wiley" class="pub-partner-img" />
-                        <img src="https://onlinelibrary.wiley.com/pb-assets/journal-banners/15213951-1545123108027.jpg"
-                            alt="physica status solidi (b)" class="pub-partner-img pub-wiley-banner" />
-                    </div>
+                <div class="pub-scopus-bottom">
+                    <div class="pub-logo scopus">Scopus-Indexed</div>
                 </div>
             </div>
         </div>
@@ -4940,20 +4973,32 @@
                             <h4>Organising Committee</h4>
                             <div class="cm-cols-2">
                                 <div class="cm-col">
-                                    <div class="cm-member"><strong>Dr. Sunil Gupta</strong><span>Dean (R&amp;D)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Divya Prakash</strong><span>Professor<br>Poornima College of Engineering</span></div>
-                                    <div class="cm-member"><strong>Dr. Sangita Gupta</strong><span>Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Sunita Kumari</strong><span>Associate Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Shiva Soni</strong><span>Associate Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Sanjeev Kumar</strong><span>Assistant Professor<br>Department of Physics<br>University of Rajasthan</span></div>
+                                    <div class="cm-member"><strong>Dr. Sunil Gupta</strong><span>Dean
+                                            (R&amp;D)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Divya Prakash</strong><span>Professor<br>Poornima
+                                            College of Engineering</span></div>
+                                    <div class="cm-member"><strong>Dr. Sangita Gupta</strong><span>Professor
+                                            (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Sunita Kumari</strong><span>Associate Professor
+                                            (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Shiva Soni</strong><span>Associate Professor
+                                            (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Sanjeev Kumar</strong><span>Assistant
+                                            Professor<br>Department of Physics<br>University of Rajasthan</span></div>
                                 </div>
                                 <div class="cm-col">
-                                    <div class="cm-member"><strong>Dr. Sonal Jain</strong><span>Associate Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Poonam Sain</strong><span>Assistant Librarian<br>University Maharani College</span></div>
-                                    <div class="cm-member"><strong>Dr. Vijay Dangi</strong><span>Assistant Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Amanpal Singh Clair</strong><span>Associate Professor (FSH)<br>Poornima University</span></div>
-                                    <div class="cm-member"><strong>Dr. Vivek Kumar Jain</strong><span>Assistant Professor<br>Department of Physics<br>University of Rajasthan</span></div>
-                                    <div class="cm-member"><strong>Dr. Pramod Kumar Yadav</strong><span>Associate Professor (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Sonal Jain</strong><span>Associate Professor
+                                            (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Poonam Sain</strong><span>Assistant
+                                            Librarian<br>University Maharani College</span></div>
+                                    <div class="cm-member"><strong>Dr. Vijay Dangi</strong><span>Assistant Professor
+                                            (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Amanpal Singh Clair</strong><span>Associate
+                                            Professor (FSH)<br>Poornima University</span></div>
+                                    <div class="cm-member"><strong>Dr. Vivek Kumar Jain</strong><span>Assistant
+                                            Professor<br>Department of Physics<br>University of Rajasthan</span></div>
+                                    <div class="cm-member"><strong>Dr. Pramod Kumar Yadav</strong><span>Associate
+                                            Professor (FSH)<br>Poornima University</span></div>
                                 </div>
                             </div>
                         </div>
