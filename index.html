@@ -2453,6 +2453,20 @@
             margin-top: 40px;
         }
 
+        .bank-col {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .bank-col .bank-card {
+            flex: 1;
+        }
+
+        .bank-col .reg-cta-center {
+            text-align: center;
+            margin-top: 28px;
+        }
+
         .bank-card {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.12);
@@ -4741,71 +4755,83 @@
                 paper in conference proceedings or any journal.</p>
 
             <div class="bank-wrap two-col reveal">
-                <div class="bank-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path d="M3 21h18M4 9l8-6 8 6M5 9v9M9 9v9M15 9v9M19 9v9M3 18h18" />
-                        </svg> Payment — Bank Account</h4>
-                    <table class="bank-table">
-                        <tr>
-                            <td>Account<br class="mobile-only-br"> Name</td>
-                            <td class="acc-val">Poornima University Part Two</td>
-                        </tr>
-                        <tr>
-                            <td>Account<br class="mobile-only-br"> Number</td>
-                            <td>50200067803850</td>
-                        </tr>
-                        <tr>
-                            <td>Bank<br class="mobile-only-br"> Name</td>
-                            <td>HDFC Bank Ltd.</td>
-                        </tr>
-                        <tr>
-                            <td>IFSC<br class="mobile-only-br"> Code</td>
-                            <td>HDFC0003873</td>
-                        </tr>
-                        <tr>
-                            <td>Swift<br class="mobile-only-br"> Code</td>
-                            <td>HDFCINBB</td>
-                        </tr>
-                        <tr>
-                            <td>MICR /<br class="mobile-only-br"> Bank Code</td>
-                            <td>302240028 / 003873</td>
-                        </tr>
-                        <tr>
-                            <td>Branch</td>
-                            <td>F129, RIICO Industrial Area, Ramchandrapura, Sitapura, Jaipur — 302022</td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="bank-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <rect x="3" y="4" width="18" height="18" rx="2" />
-                            <path d="M16 2v4M8 2v4M3 10h18" />
-                        </svg> Registration Windows</h4>
-                    <div class="reg-window"><span class="rw-date">Until Jan 25, 2027</span>
-                        <h5>Early Bird Registration</h5>
-                        <p>Best rates — limited period. Register early to save.</p>
+                <div class="bank-col">
+                    <div class="bank-card">
+                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 21h18M4 9l8-6 8 6M5 9v9M9 9v9M15 9v9M19 9v9M3 18h18" />
+                            </svg> Payment — Bank Account</h4>
+                        <table class="bank-table">
+                            <tr>
+                                <td>Account<br class="mobile-only-br"> Name</td>
+                                <td class="acc-val">Poornima University Part Two</td>
+                            </tr>
+                            <tr>
+                                <td>Account<br class="mobile-only-br"> Number</td>
+                                <td>50200067803850</td>
+                            </tr>
+                            <tr>
+                                <td>Bank<br class="mobile-only-br"> Name</td>
+                                <td>HDFC Bank Ltd.</td>
+                            </tr>
+                            <tr>
+                                <td>IFSC<br class="mobile-only-br"> Code</td>
+                                <td>HDFC0003873</td>
+                            </tr>
+                            <tr>
+                                <td>Swift<br class="mobile-only-br"> Code</td>
+                                <td>HDFCINBB</td>
+                            </tr>
+                            <tr>
+                                <td>MICR /<br class="mobile-only-br"> Bank Code</td>
+                                <td>302240028 / 003873</td>
+                            </tr>
+                            <tr>
+                                <td>Branch</td>
+                                <td>F129, RIICO Industrial Area, Ramchandrapura, Sitapura, Jaipur — 302022</td>
+                            </tr>
+                        </table>
                     </div>
-                    <div class="reg-window"><span class="rw-date">Until Feb 15, 2027</span>
-                        <h5>Standard Registration</h5>
-                        <p>Standard fees apply for all categories.</p>
-                    </div>
-                    <div class="reg-window warn"><span class="rw-date">After Feb 15, 2027</span>
-                        <h5>Late Registration</h5>
-                        <p>Higher late fees apply — avoid delays.</p>
+                    <div class="reg-cta-center">
+                        <a href="https://paytm.me/PYTMPS/w23FadP" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary btn-blink-reg">
+                            Pay Now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" style="margin-left: 8px;" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
-            </div>
-
-            <div class="reg-cta-center reveal" style="text-align: center; margin-top: 38px;">
-                <a href="https://forms.gle/wQqRCMswaapSR4Ma6" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-primary btn-blink-reg">
-                    Register Now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.2" style="margin-left: 8px;" aria-hidden="true">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
-                    </svg>
-                </a>
+                <div class="bank-col">
+                    <div class="bank-card">
+                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" />
+                                <path d="M16 2v4M8 2v4M3 10h18" />
+                            </svg> Registration Windows</h4>
+                        <div class="reg-window"><span class="rw-date">Until Jan 25, 2027</span>
+                            <h5>Early Bird Registration</h5>
+                            <p>Best rates — limited period. Register early to save.</p>
+                        </div>
+                        <div class="reg-window"><span class="rw-date">Until Feb 15, 2027</span>
+                            <h5>Standard Registration</h5>
+                            <p>Standard fees apply for all categories.</p>
+                        </div>
+                        <div class="reg-window warn"><span class="rw-date">After Feb 15, 2027</span>
+                            <h5>Late Registration</h5>
+                            <p>Higher late fees apply — avoid delays.</p>
+                        </div>
+                    </div>
+                    <div class="reg-cta-center">
+                        <a href="https://forms.gle/wQqRCMswaapSR4Ma6" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary btn-blink-reg">
+                            Register Now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" style="margin-left: 8px;" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
